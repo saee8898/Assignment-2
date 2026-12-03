@@ -69,3 +69,32 @@ Manages system security, database, and backups.
 -As an Admin, I want reports, so that usage can be monitored.
 
 ## 5.Acceptance Criteria
+1. Given: The student is registered in the system.
+
+When: The student enters a valid username and password.
+
+Then: The system should allow the student to log in successfully.
+
+2. Given: The student is logged in.
+
+When: The student selects a book.
+
+Then: The system should display the book's availability status.
+
+3. Given: The student is logged in and the book is currently unavailable.
+
+When: The student clicks on the Reserve Book option.
+
+Then: The system should successfully reserve the book.
+
+4. Given: The student is logged in.
+
+When: The student opens the Borrowing History section.
+
+Then: The system should display the list of previously borrowed and returned books.
+
+5. Given: The student has borrowed a book.
+
+When: The book's due date is approaching.
+
+Then: The system should send a reminder notification to the student.
